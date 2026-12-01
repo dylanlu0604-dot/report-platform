@@ -1,6 +1,24 @@
 [
   {
     "Source": "DIR",
+    "Date": "2026年12月01日",
+    "Name": "2026年7-9月期法人企業統計と2次QE予測",
+    "Link": "https://www.dir.co.jp/report/research/economics/japan/20261201_026223.pdf"
+  },
+  {
+    "Source": "DIR",
+    "Date": "2026年12月01日",
+    "Name": "2026年10月雇用統計",
+    "Link": "https://www.dir.co.jp/report/research/economics/japan/20261201_026222.pdf"
+  },
+  {
+    "Source": "DIR",
+    "Date": "2026年11月30日",
+    "Name": "2026年10月鉱工業生産",
+    "Link": "https://www.dir.co.jp/report/research/economics/japan/20261130_026220.pdf"
+  },
+  {
+    "Source": "DIR",
     "Date": "2026年11月27日",
     "Name": "中国：急発展する再生可能エネルギーと内巻",
     "Link": "https://www.dir.co.jp/report/research/economics/china/20261127_026217.pdf"
@@ -54,184 +72,10 @@
     "Link": "https://www.dir.co.jp/report/research/economics/china/20261124_026207.pdf"
   },
   {
-    "Source": "DIR",
-    "Date": "2026年11月20日",
-    "Name": "中国：ユニコーンの勃興とK字型経済の行方",
-    "Link": "https://www.dir.co.jp/report/research/economics/china/20261120_026204.pdf"
-  },
-  {
-    "Source": "DIR",
-    "Date": "2026年11月20日",
-    "Name": "2026年10月全国消費者物価",
-    "Link": "https://www.dir.co.jp/report/research/economics/japan/20261120_026205.pdf"
-  },
-  {
-    "Source": "DIR",
-    "Date": "2026年11月20日",
-    "Name": "第231回日本経済予測",
-    "Link": "https://www.dir.co.jp/report/research/economics/outlook/20261120_026203.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.26",
-    "Name": "揺れる市場の米金融政策見通し ～経済指標で過熱する利上げ見通しが、株安で沈静化を繰り返す～",
-    "Link": "https://www.dlri.co.jp/files/macro/678564.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.13",
-    "Name": "【1分解説】オルタナティブ投資とは?",
-    "Link": "https://www.dlri.co.jp/files/ld/678173.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026年11月11",
-    "Name": "経済財政諮問会議（2026年11月11日）解説 〜今後のマクロ経済運営、成長志向型で持続可能な社会基盤の強化～",
-    "Link": "https://www.dlri.co.jp/files/macro/678315.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.09",
-    "Name": "小学校における金融経済教育の歩みと現在 ～こどもNISAの導入で問われる金融経済教育（前編）～",
-    "Link": "https://www.dlri.co.jp/files/asset/678057.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.26",
-    "Name": "2026年株式市場振り返りと2027年見通し 〜カタリストは「日銀利上げ」「食料品消費減税」「フィジカルAI開発進展」～",
-    "Link": "https://www.dlri.co.jp/files/macro/678573.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.13",
-    "Name": "【1分解説】生命保険料控除の子育て世帯への特別措置とは？",
-    "Link": "https://www.dlri.co.jp/files/ld/678209.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.16",
-    "Name": "外需依存を強める中国経済が直面するジレンマ ～内需低迷が長期化するなか、人民元高への警戒と景気対策の限界が浮き彫りに～",
-    "Link": "https://www.dlri.co.jp/files/macro/678277.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.16",
-    "Name": "2026年7-9月期GDP（１次速報値） ～一時的な下押しで足踏みも、10-12月期は再び持ち直しへ～",
-    "Link": "https://www.dlri.co.jp/files/macro/678218.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.19",
-    "Name": "米国の先端半導体規制は新たな段階へ、中国のAI開発に広がる包囲網 ～第三国経由の利用も制限、米中の技術分断が進むなかで問われる日本の対応～",
-    "Link": "https://www.dlri.co.jp/files/macro/678419.pdf"
-  },
-  {
     "Source": "DLRI",
     "Date": "2026.11.18",
-    "Name": "注目のキーワード『ふるさと納税』",
-    "Link": "https://www.dlri.co.jp/files/dlri/678249.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.13",
-    "Name": "【1分解説】公的年金等の受給者の扶養親族等申告書とは？",
-    "Link": "https://www.dlri.co.jp/files/ld/678170.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "中古マンション市場の調整はどこまで進んだか ～首都圏の成約・在庫と地域別価格の動きを点検する～",
-    "Link": "https://www.dlri.co.jp/files/asset/678467.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026年11月24",
-    "Name": "経済財政諮問会議（2026年11月24日）解説 〜社会保障制度改革と令和９年度予算編成の基本方針（原案）～",
-    "Link": "https://www.dlri.co.jp/files/macro/684007.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.09",
-    "Name": "南ア統一地方選でANCの退潮が鮮明に、政治の行方とランド相場は ～DA躍進はランド相場の支援材料となるも、連立運営の複雑化が改革進展の障害となるか～",
-    "Link": "https://www.dlri.co.jp/files/macro/678088.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.09",
-    "Name": "米中間選挙を経てトランプ米政権の対中姿勢はどうなるか、日本への影響は ～トランプ外交は対中関係改善を模索する可能性の一方、構造的な対立は残る～",
-    "Link": "https://www.dlri.co.jp/files/macro/678094.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.26",
-    "Name": "日銀は12 月の利上げを見送りへ",
-    "Link": "https://www.dlri.co.jp/files/macro/678567.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "ＡＩバブル測定器としての台湾輸出受注（26 年10 月）",
-    "Link": "https://www.dlri.co.jp/files/macro/678470.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.09",
-    "Name": "イスラエル総選挙の結果と新政権の行方 ～アイゼンコット政権樹立には未だ険しい道のり～",
-    "Link": "https://www.dlri.co.jp/files/macro/678097.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.10",
-    "Name": "住宅価格も金利も上昇、住宅ローン減税はどこまで効くか ～控除率引き上げという選択肢を考える～",
-    "Link": "https://www.dlri.co.jp/files/asset/678100.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.16",
-    "Name": "タイ・７-９月GDPは外需主導で底堅さをみせるも、先行きは不透明 ～AI・半導体需要が下支えする一方、インフレと異常気象が内需の重しに～",
-    "Link": "https://www.dlri.co.jp/files/macro/678294.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.20",
-    "Name": "台湾・10月輸出受注額は過去最高を更新（Asia Weekly） ～世界的なAI・半導体関連需要の旺盛さを追い風に、米国向けなどで高い伸びが続く～",
-    "Link": "https://www.dlri.co.jp/files/macro/678453.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "家計のおカネは株式から国債へ 日銀の利上げの影響",
-    "Link": "https://www.dlri.co.jp/files/macro/678364.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.13",
-    "Name": "【1分解説】データセンターとは？",
-    "Link": "https://www.dlri.co.jp/files/ld/678183.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.25",
-    "Name": "豪ドル安を促してきたRBAの利下げ観測は「行き過ぎ」か ～根強いインフレ圧力が豪ドル相場を下支えするも、米ドル高圧力が上値を抑える展開へ～",
-    "Link": "https://www.dlri.co.jp/files/macro/678543.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "公的年金、マクロ経済スライド発動の可能性高まる ～2027年度の基礎年金改定率は0.8％増、厚生年金の報酬比例は0.9％増と推計～",
-    "Link": "https://www.dlri.co.jp/files/asset/678620.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "損切りか長期保有か　悩ましいデータ",
-    "Link": "https://www.dlri.co.jp/files/macro/678629.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.26",
-    "Name": "韓国、ＡＩ・半導体ブームが促す中銀の追加利上げ再開 ～景気拡大の陰でインフレと不動産高騰への懸念がくすぶる、中銀はタカ派姿勢を維持へ～",
-    "Link": "https://www.dlri.co.jp/files/macro/678570.pdf"
+    "Name": "家計は国債の新たな買い手となるか？ ～イタリアで広がる家計の国債購入と日本への示唆～",
+    "Link": "https://www.dlri.co.jp/files/macro/678367.pdf"
   },
   {
     "Source": "DLRI",
@@ -241,21 +85,27 @@
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.16",
-    "Name": "2026～2027年度日本経済見通し（2026年11月）（2026年7-9月期GDP1次速報後改定）",
-    "Link": "https://www.dlri.co.jp/files/macro/678272.pdf"
+    "Date": "2026.11.27",
+    "Name": "NZ総選挙､国民党中心の政権継続が有力も高まる政策運営の不透明感 ～オポチュニティ党が政権の帰趨を握り､新政権の政策は金融政策やNZドル相場にも影響～",
+    "Link": "https://www.dlri.co.jp/files/macro/678647.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "米国：26年11月PMIは実態以上に強い可能性  ～根強いインフレ粘着性を受け、FRBは25bpの追加利上げへ～",
-    "Link": "https://www.dlri.co.jp/files/macro/678611.pdf"
+    "Date": "2026.11.20",
+    "Name": "南ア中銀はインフレ加速下でも利上げを一時停止、ランド相場の先行きは？ ～追加利上げに含みも、米ドル高や金価格の下落、政治的不透明感がランド相場の重しに～",
+    "Link": "https://www.dlri.co.jp/files/macro/678439.pdf"
   },
   {
     "Source": "DLRI",
     "Date": "2026.11.18",
-    "Name": "時事雑感(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678252.pdf"
+    "Name": "内外経済ウォッチ『日本～春闘は「上げ方」も焦点に～』(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678233.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.10",
+    "Name": "2026年7-9月期GDP予測(最終版) ～前期比年率▲0.4％の小幅マイナス成長を予想～",
+    "Link": "https://www.dlri.co.jp/files/macro/678117.pdf"
   },
   {
     "Source": "DLRI",
@@ -271,15 +121,27 @@
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "台湾､AI・半導体関連など外需産業を中心に生産拡大続く（Asia Weekly） ～シンガポール政府は2026年の成長率見通しを「６％程度」に上方修正～",
-    "Link": "https://www.dlri.co.jp/files/macro/678644.pdf"
+    "Date": "2026.11.12",
+    "Name": "10月企業物価指数 ～前年比＋7.1％、電力や石油・石炭製品を中心に幾分加速～",
+    "Link": "https://www.dlri.co.jp/files/macro/678205.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.25",
-    "Name": "10月企業向けサービス価格指数 ～前年比＋4.2％、国際運輸以外でも伸びが拡大～",
-    "Link": "https://www.dlri.co.jp/files/macro/678535.pdf"
+    "Date": "2026.11.24",
+    "Name": "ＡＩバブル測定器としての台湾輸出受注（26 年10 月）",
+    "Link": "https://www.dlri.co.jp/files/macro/678470.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.30",
+    "Name": "AIの利用単価の下落は、AI・半導体相場の転換点となるのか？ ～価格競争と巨額投資が問う、利益成長の持続力～",
+    "Link": "https://www.dlri.co.jp/files/asset/684026.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.13",
+    "Name": "【1分解説】公的年金等の受給者の扶養親族等申告書とは？",
+    "Link": "https://www.dlri.co.jp/files/ld/678170.pdf"
   },
   {
     "Source": "DLRI",
@@ -289,33 +151,45 @@
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "インドネシア中銀はルピア安阻止へ利上げも、政策運営の難しさは増す一方 ～政府の景気下支え要請と金融市場の通貨安定要求との「板挟み」が続く可能性～",
-    "Link": "https://www.dlri.co.jp/files/macro/678414.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "家計は国債の新たな買い手となるか？ ～イタリアで広がる家計の国債購入と日本への示唆～",
-    "Link": "https://www.dlri.co.jp/files/macro/678367.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "米国出張報告（2026年11月） ～1人1票と1ドル１票～",
-    "Link": "https://www.dlri.co.jp/files/macro/678525.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.12",
-    "Name": "価格転嫁の「第二波」に警戒（26年10月企業物価指数） ～川下への転嫁が続くなか、川上価格が再上昇。物価高長期化のリスク～",
-    "Link": "https://www.dlri.co.jp/files/macro/678201.pdf"
-  },
-  {
-    "Source": "DLRI",
     "Date": "2026.11.20",
-    "Name": "消費者物価指数（全国・2026年10月） ～予想下振れも、先行きの物価再加速シナリオは変わらず～",
-    "Link": "https://www.dlri.co.jp/files/macro/678442.pdf"
+    "Name": "米国：着工増加も許可件数が急減（26年10月住宅着工）  ～関税・人手不足・7％金利が重荷に～",
+    "Link": "https://www.dlri.co.jp/files/macro/678459.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "内外経済ウォッチ『米国～26年中間選挙でトランプ共和党が大敗･政権の自滅～』(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678236.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "米国：表面鈍化もコアの勢い加速で基調は堅調（26年10月小売売上高）   ～高金利下での消費の底堅さが裏付けるFRBのタカ派スタンス～",
+    "Link": "https://www.dlri.co.jp/files/macro/678356.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.13",
+    "Name": "【1分解説】データセンターとは？",
+    "Link": "https://www.dlri.co.jp/files/ld/678183.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.25",
+    "Name": "10月企業向けサービス価格指数 ～前年比＋4.2％、国際運輸以外でも伸びが拡大～",
+    "Link": "https://www.dlri.co.jp/files/macro/678535.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.26",
+    "Name": "日銀は12 月の利上げを見送りへ",
+    "Link": "https://www.dlri.co.jp/files/macro/678567.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.10",
+    "Name": "中国景気は内需の弱さを背景に外需依存を深める展開が続く ～米中「貿易休戦」の延長は追い風も、巨額の貿易黒字が新たな摩擦を招く可能性～",
+    "Link": "https://www.dlri.co.jp/files/macro/678128.pdf"
   },
   {
     "Source": "DLRI",
@@ -326,14 +200,8 @@
   {
     "Source": "DLRI",
     "Date": "2026.11.18",
-    "Name": "内外経済ウォッチ『欧州～フランスで広がる怒りの正体～』(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678239.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "中小企業向け補助金政策・成長支援制度の課題 〜賃上げ要件の意義、成長宣言制度の効果、金利上昇下での財務・金融機関連携～",
-    "Link": "https://www.dlri.co.jp/files/macro/678497.pdf"
+    "Name": "インドネシア中銀はルピア安阻止へ利上げも、政策運営の難しさは増す一方 ～政府の景気下支え要請と金融市場の通貨安定要求との「板挟み」が続く可能性～",
+    "Link": "https://www.dlri.co.jp/files/macro/678414.pdf"
   },
   {
     "Source": "DLRI",
@@ -344,200 +212,14 @@
   {
     "Source": "DLRI",
     "Date": "2026.11.30",
-    "Name": "戸建住宅を使い捨てず、「資産」に変えるには ～住宅ストックを次世代につなぐ（1）既存戸建住宅の評価と活用～",
-    "Link": "https://www.dlri.co.jp/files/asset/683995.pdf"
+    "Name": "FRBの利上げが揺さぶるAI関連株 ～資金調達環境の変化がAI関連投資の重石となる可能性～",
+    "Link": "https://www.dlri.co.jp/files/macro/684041.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.25",
-    "Name": "米国経済マンスリー：2026年11月 ～インフレ上振れが続く～",
-    "Link": "https://www.dlri.co.jp/files/macro/678549.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "住宅ローン返済額が大きい家計ほど、投資も多い？ ～月20万円以上の返済世帯では、有価証券保有額は平均約1,000万円～",
-    "Link": "https://www.dlri.co.jp/files/asset/678464.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "ＥＣＢ新体制に多彩な実力派 ～物価安定と金融安定の両立が課題～",
-    "Link": "https://www.dlri.co.jp/files/macro/678479.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.19",
-    "Name": "豪ドル相場を取り巻く環境に変化、先行きは下値を探る展開も ～雇用環境の悪化でRBAの追加利上げ観測が後退、金融政策の方向性の違いも重しに～",
-    "Link": "https://www.dlri.co.jp/files/macro/678430.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.16",
-    "Name": "トランプ政権に逆風、AI・半導体株の勝ち組は変わるのか ～米中間選挙で揺らぐAI投資と個人投資家の選択～",
-    "Link": "https://www.dlri.co.jp/files/asset/678255.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "大企業の現預金の動向をどう読むか? ～業種別動向と最大手自動車メーカーの資金保有方針から～",
-    "Link": "https://www.dlri.co.jp/files/asset/678346.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.20",
-    "Name": "米国：着工増加も許可件数が急減（26年10月住宅着工）  ～関税・人手不足・7％金利が重荷に～",
-    "Link": "https://www.dlri.co.jp/files/macro/678459.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.10",
-    "Name": "フィリピン経済はスタグフレーションの様相、マルコス政権への逆風が強まる ～ペソ安と物価高、景気低迷の悪循環が続くなか、2028 年大統領選への影響にも注目～",
-    "Link": "https://www.dlri.co.jp/files/macro/678120.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.19",
-    "Name": "10月FOMC議事要旨：12月利上げ視野、少数ながら50bp議論   ～FRBは2027年のインフレ鈍化シナリオを維持～",
-    "Link": "https://www.dlri.co.jp/files/macro/678424.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.10",
-    "Name": "『主な意見』に「主な異見」なし",
-    "Link": "https://www.dlri.co.jp/files/macro/678114.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "マーケット見通し『向こう１年間の市場見通し』(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678227.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "NZ総選挙､国民党中心の政権継続が有力も高まる政策運営の不透明感 ～オポチュニティ党が政権の帰趨を握り､新政権の政策は金融政策やNZドル相場にも影響～",
-    "Link": "https://www.dlri.co.jp/files/macro/678647.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.17",
-    "Name": "世界経済見通し（日米欧亜・2026年11月）",
-    "Link": "https://www.dlri.co.jp/files/macro/678326.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "イベントカレンダー『各国の主要政治・経済イベント予定』(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678230.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "米消費者信頼感、1年10カ月ぶり高水準へ急上昇（26年11月）   ～マインド急改善も、金利上昇が米消費の重荷に～",
-    "Link": "https://www.dlri.co.jp/files/macro/678662.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "2027年の日本経済展望 ～複合危機下の構造転換と着実な「実質賃金プラス定着」が試される正念場～",
-    "Link": "https://www.dlri.co.jp/files/macro/678653.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "内外経済ウォッチ『日本～春闘は「上げ方」も焦点に～』(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678233.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "内外経済ウォッチ『アジア・新興国～台湾､AI･半導体特需で高成長も､金融市場に懸念材料～』(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678242.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "マレーシア･７-９月GDPはAI・半導体需要を追い風に堅調な拡大が続く ～高成長が続く一方、AI関連規制や外部環境の変化が先行きの不透明要因に～",
-    "Link": "https://www.dlri.co.jp/files/macro/678370.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.30",
-    "Name": "AI バブル測定器としての鉱工業生産（26年10月）",
-    "Link": "https://www.dlri.co.jp/files/macro/684004.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.13",
-    "Name": "インド・10月インフレ率は前年比＋6.09％と目標レンジ超え（Asia Weekly） ～世界的なAI・半導体需要の旺盛さを反映して、台湾の10月輸出額は過去最高を更新～",
-    "Link": "https://www.dlri.co.jp/files/macro/678212.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.25",
-    "Name": "AI・半導体株の下落は、バブル崩壊のサインなのか？  ～株価調整と本格的な崩壊を分ける3つの条件～",
-    "Link": "https://www.dlri.co.jp/files/asset/678532.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.11",
-    "Name": "心地悪い米10 月ＣＰＩ ウォラー理事は大幅利上げに言及",
-    "Link": "https://www.dlri.co.jp/files/macro/678134.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.12",
-    "Name": "工作機械受注が教えてくれる日本株・世界経済（26 年10 月）",
-    "Link": "https://www.dlri.co.jp/files/macro/678186.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "10月FD-ID指数 ～川上のコスト上昇圧力が根強く、川下の価格上昇率も再加速～",
-    "Link": "https://www.dlri.co.jp/files/macro/678623.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.27",
-    "Name": "消費者物価指数（東京都区部・2026年11月） ～コアコアは予想下振れも、物価上昇圧力は依然強い～",
-    "Link": "https://www.dlri.co.jp/files/macro/678634.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.20",
-    "Name": "ＡＩインフレとの闘い",
-    "Link": "https://www.dlri.co.jp/files/macro/678436.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "米国：表面鈍化もコアの勢い加速で基調は堅調（26年10月小売売上高）   ～高金利下での消費の底堅さが裏付けるFRBのタカ派スタンス～",
-    "Link": "https://www.dlri.co.jp/files/macro/678356.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.18",
-    "Name": "内外経済ウォッチ『米国～26年中間選挙でトランプ共和党が大敗･政権の自滅～』(2026年12月号)",
-    "Link": "https://www.dlri.co.jp/files/dlri/678236.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.09",
-    "Name": "GPIF、運用姿勢に変化なし ～2026年9月末の運用実績速報、国内債券の比率引き上げ観測は後退か～",
-    "Link": "https://www.dlri.co.jp/files/asset/678077.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.10",
-    "Name": "2026年7-9月期GDP予測(最終版) ～前期比年率▲0.4％の小幅マイナス成長を予想～",
-    "Link": "https://www.dlri.co.jp/files/macro/678117.pdf"
-  },
-  {
-    "Source": "DLRI",
-    "Date": "2026.11.16",
-    "Name": "金利上昇で変わる不動産の潮目 〜都心の調整と郊外シフトを読み解く～",
-    "Link": "https://www.dlri.co.jp/files/macro/678269.pdf"
+    "Date": "2026.12.01",
+    "Name": "中学校・高校における金融経済教育の現状と課題 ～こどもNISAの導入で問われる金融経済教育（後編）～",
+    "Link": "https://www.dlri.co.jp/files/asset/684060.pdf"
   },
   {
     "Source": "DLRI",
@@ -547,27 +229,51 @@
   },
   {
     "Source": "DLRI",
+    "Date": "2026.11.27",
+    "Name": "2027年の日本経済展望 ～複合危機下の構造転換と着実な「実質賃金プラス定着」が試される正念場～",
+    "Link": "https://www.dlri.co.jp/files/macro/678653.pdf"
+  },
+  {
+    "Source": "DLRI",
     "Date": "2026.11.30",
-    "Name": "スペイン総選挙は右派が過半数確保 ～政治の安定化と成長モデルの転換～",
-    "Link": "https://www.dlri.co.jp/files/macro/684012.pdf"
+    "Name": "AI バブル測定器としての鉱工業生産（26年10月）",
+    "Link": "https://www.dlri.co.jp/files/macro/684004.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "アジア・パシフィック経済マンスリー：2026年11月 ～利上げ継続と様子見に割れるアジア中銀～",
-    "Link": "https://www.dlri.co.jp/files/macro/678522.pdf"
+    "Date": "2026.11.30",
+    "Name": "戸建住宅を使い捨てず、「資産」に変えるには ～住宅ストックを次世代につなぐ（1）既存戸建住宅の評価と活用～",
+    "Link": "https://www.dlri.co.jp/files/asset/683995.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.24",
-    "Name": "米国：鉱工業生産は予想外の下振れも堅調基調(2026年10月)   ～天候要因の剥落とAI需要の明暗～",
-    "Link": "https://www.dlri.co.jp/files/macro/678502.pdf"
+    "Date": "2026.11.10",
+    "Name": "『主な意見』に「主な異見」なし",
+    "Link": "https://www.dlri.co.jp/files/macro/678114.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.11",
-    "Name": "米国コアCPIが3カ月連続で予想を上振れ(2026年10月)  ～12月FOMCでの25bpの利上げが濃厚、一部で50bpの利上げ警戒～",
-    "Link": "https://www.dlri.co.jp/files/macro/678142.pdf"
+    "Date": "2026.11.27",
+    "Name": "10月FD-ID指数 ～川上のコスト上昇圧力が根強く、川下の価格上昇率も再加速～",
+    "Link": "https://www.dlri.co.jp/files/macro/678623.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.12.01",
+    "Name": "2026年7-9月期GDP（2次速報値）予測 ～前期比年率▲0.3％への小幅下方修正を予想～",
+    "Link": "https://www.dlri.co.jp/files/macro/684067.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.12.01",
+    "Name": "AI バブル測定器としての韓国貿易統計（26 年11 月）",
+    "Link": "https://www.dlri.co.jp/files/macro/684050.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.20",
+    "Name": "消費者物価指数（全国・2026年10月） ～予想下振れも、先行きの物価再加速シナリオは変わらず～",
+    "Link": "https://www.dlri.co.jp/files/macro/678442.pdf"
   },
   {
     "Source": "DLRI",
@@ -578,26 +284,296 @@
   {
     "Source": "DLRI",
     "Date": "2026.11.24",
+    "Name": "アジア・パシフィック経済マンスリー：2026年11月 ～利上げ継続と様子見に割れるアジア中銀～",
+    "Link": "https://www.dlri.co.jp/files/macro/678522.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.27",
+    "Name": "米消費者信頼感、1年10カ月ぶり高水準へ急上昇（26年11月）   ～マインド急改善も、金利上昇が米消費の重荷に～",
+    "Link": "https://www.dlri.co.jp/files/macro/678662.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026年11月11",
+    "Name": "経済財政諮問会議（2026年11月11日）解説 〜今後のマクロ経済運営、成長志向型で持続可能な社会基盤の強化～",
+    "Link": "https://www.dlri.co.jp/files/macro/678315.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.27",
+    "Name": "米国：26年11月PMIは実態以上に強い可能性  ～根強いインフレ粘着性を受け、FRBは25bpの追加利上げへ～",
+    "Link": "https://www.dlri.co.jp/files/macro/678611.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.13",
+    "Name": "インド・10月インフレ率は前年比＋6.09％と目標レンジ超え（Asia Weekly） ～世界的なAI・半導体需要の旺盛さを反映して、台湾の10月輸出額は過去最高を更新～",
+    "Link": "https://www.dlri.co.jp/files/macro/678212.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.30",
+    "Name": "スペイン総選挙は右派が過半数確保 ～政治の安定化と成長モデルの転換～",
+    "Link": "https://www.dlri.co.jp/files/macro/684012.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "大企業の現預金の動向をどう読むか? ～業種別動向と最大手自動車メーカーの資金保有方針から～",
+    "Link": "https://www.dlri.co.jp/files/asset/678346.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.26",
+    "Name": "揺れる市場の米金融政策見通し ～経済指標で過熱する利上げ見通しが、株安で沈静化を繰り返す～",
+    "Link": "https://www.dlri.co.jp/files/macro/678564.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.19",
+    "Name": "10月FOMC議事要旨：12月利上げ視野、少数ながら50bp議論   ～FRBは2027年のインフレ鈍化シナリオを維持～",
+    "Link": "https://www.dlri.co.jp/files/macro/678424.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "注目のキーワード『ふるさと納税』",
+    "Link": "https://www.dlri.co.jp/files/dlri/678249.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
+    "Name": "米国出張報告（2026年11月） ～1人1票と1ドル１票～",
+    "Link": "https://www.dlri.co.jp/files/macro/678525.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
     "Name": "英国とＥＵの関係改善が新たな段階へ ～貿易障壁の削減で合意、ＥＵ再加盟も将来の選択肢に～",
     "Link": "https://www.dlri.co.jp/files/macro/678476.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.12",
-    "Name": "10月企業物価指数 ～前年比＋7.1％、電力や石油・石炭製品を中心に幾分加速～",
-    "Link": "https://www.dlri.co.jp/files/macro/678205.pdf"
+    "Date": "2026.11.20",
+    "Name": "台湾・10月輸出受注額は過去最高を更新（Asia Weekly） ～世界的なAI・半導体関連需要の旺盛さを追い風に、米国向けなどで高い伸びが続く～",
+    "Link": "https://www.dlri.co.jp/files/macro/678453.pdf"
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.09",
-    "Name": "なぜ暗号資産はハッキングされてもなくならないのか ～巨額流出が続いても消えない需要と、投資家が負うリスク～",
-    "Link": "https://www.dlri.co.jp/files/asset/678064.pdf"
+    "Date": "2026.11.13",
+    "Name": "【1分解説】オルタナティブ投資とは?",
+    "Link": "https://www.dlri.co.jp/files/ld/678173.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.19",
+    "Name": "豪ドル相場を取り巻く環境に変化、先行きは下値を探る展開も ～雇用環境の悪化でRBAの追加利上げ観測が後退、金融政策の方向性の違いも重しに～",
+    "Link": "https://www.dlri.co.jp/files/macro/678430.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.26",
+    "Name": "韓国、ＡＩ・半導体ブームが促す中銀の追加利上げ再開 ～景気拡大の陰でインフレと不動産高騰への懸念がくすぶる、中銀はタカ派姿勢を維持へ～",
+    "Link": "https://www.dlri.co.jp/files/macro/678570.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.16",
+    "Name": "金利上昇で変わる不動産の潮目 〜都心の調整と郊外シフトを読み解く～",
+    "Link": "https://www.dlri.co.jp/files/macro/678269.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.27",
+    "Name": "公的年金、マクロ経済スライド発動の可能性高まる ～2027年度の基礎年金改定率は0.8％増、厚生年金の報酬比例は0.9％増と推計～",
+    "Link": "https://www.dlri.co.jp/files/asset/678620.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.17",
+    "Name": "世界経済見通し（日米欧亜・2026年11月）",
+    "Link": "https://www.dlri.co.jp/files/macro/678326.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.11",
+    "Name": "米国コアCPIが3カ月連続で予想を上振れ(2026年10月)  ～12月FOMCでの25bpの利上げが濃厚、一部で50bpの利上げ警戒～",
+    "Link": "https://www.dlri.co.jp/files/macro/678142.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.16",
+    "Name": "トランプ政権に逆風、AI・半導体株の勝ち組は変わるのか ～米中間選挙で揺らぐAI投資と個人投資家の選択～",
+    "Link": "https://www.dlri.co.jp/files/asset/678255.pdf"
   },
   {
     "Source": "DLRI",
     "Date": "2026.11.18",
-    "Name": "時評『「運用は国家なり」』",
-    "Link": "https://www.dlri.co.jp/files/dlri/678221.pdf"
+    "Name": "内外経済ウォッチ『アジア・新興国～台湾､AI･半導体特需で高成長も､金融市場に懸念材料～』(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678242.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.13",
+    "Name": "【1分解説】生命保険料控除の子育て世帯への特別措置とは？",
+    "Link": "https://www.dlri.co.jp/files/ld/678209.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
+    "Name": "中古マンション市場の調整はどこまで進んだか ～首都圏の成約・在庫と地域別価格の動きを点検する～",
+    "Link": "https://www.dlri.co.jp/files/asset/678467.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.25",
+    "Name": "豪ドル安を促してきたRBAの利下げ観測は「行き過ぎ」か ～根強いインフレ圧力が豪ドル相場を下支えするも、米ドル高圧力が上値を抑える展開へ～",
+    "Link": "https://www.dlri.co.jp/files/macro/678543.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "グローバル経済『各国経済の6ヶ月見通し』(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678224.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.11",
+    "Name": "インド株は長期の調整から一転して急反発、上昇基調は定着するか ～原油安と国際投資資金の回帰が追い風も、持続的な株高には企業業績の改善がカギに～",
+    "Link": "https://www.dlri.co.jp/files/macro/678164.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026年11月24",
+    "Name": "経済財政諮問会議（2026年11月24日）解説 〜社会保障制度改革と令和９年度予算編成の基本方針（原案）～",
+    "Link": "https://www.dlri.co.jp/files/macro/684007.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.26",
+    "Name": "ＣＯＰ３１が浮き彫りにした気候変動対策を巡る国際協調の限界 ～包括合意の不成立を経て、日本に求められる役割を考える～",
+    "Link": "https://www.dlri.co.jp/files/macro/678608.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.12",
+    "Name": "工作機械受注が教えてくれる日本株・世界経済（26 年10 月）",
+    "Link": "https://www.dlri.co.jp/files/macro/678186.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "時事雑感(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678252.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "マレーシア･７-９月GDPはAI・半導体需要を追い風に堅調な拡大が続く ～高成長が続く一方、AI関連規制や外部環境の変化が先行きの不透明要因に～",
+    "Link": "https://www.dlri.co.jp/files/macro/678370.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.11",
+    "Name": "心地悪い米10 月ＣＰＩ ウォラー理事は大幅利上げに言及",
+    "Link": "https://www.dlri.co.jp/files/macro/678134.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "イベントカレンダー『各国の主要政治・経済イベント予定』(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678230.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.26",
+    "Name": "米国：GDP2次推計は年率＋4.3％へ大幅上方改定(26年7-9月期)     ～消費・AI投資主導の力強い内需と高インフレで、FRB追加利上げへ～",
+    "Link": "https://www.dlri.co.jp/files/macro/678561.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.25",
+    "Name": "AI・半導体株の下落は、バブル崩壊のサインなのか？  ～株価調整と本格的な崩壊を分ける3つの条件～",
+    "Link": "https://www.dlri.co.jp/files/asset/678532.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.25",
+    "Name": "米国経済マンスリー：2026年11月 ～インフレ上振れが続く～",
+    "Link": "https://www.dlri.co.jp/files/macro/678549.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.12.01",
+    "Name": "金融市場で進むインド資産見直しの動き、景気も堅調だが死角はないか ～原油高の一服や投資資金の回帰が追い風も、インフレの高止まりと追加利上げに懸念～",
+    "Link": "https://www.dlri.co.jp/files/macro/684070.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.30",
+    "Name": "中国景気､外需に一筋の光も内需低迷から抜け出せず ～AI･半導体を巡る米中対立は新たな火種､株式相場も政策支援依存する展開が続くか～",
+    "Link": "https://www.dlri.co.jp/files/macro/684033.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
+    "Name": "住宅ローン返済額が大きい家計ほど、投資も多い？ ～月20万円以上の返済世帯では、有価証券保有額は平均約1,000万円～",
+    "Link": "https://www.dlri.co.jp/files/asset/678464.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "家計のおカネは株式から国債へ 日銀の利上げの影響",
+    "Link": "https://www.dlri.co.jp/files/macro/678364.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.16",
+    "Name": "2026～2027年度日本経済見通し（2026年11月）（2026年7-9月期GDP1次速報後改定）",
+    "Link": "https://www.dlri.co.jp/files/macro/678272.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.27",
+    "Name": "消費者物価指数（東京都区部・2026年11月） ～コアコアは予想下振れも、物価上昇圧力は依然強い～",
+    "Link": "https://www.dlri.co.jp/files/macro/678634.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
+    "Name": "ＥＣＢ新体制に多彩な実力派 ～物価安定と金融安定の両立が課題～",
+    "Link": "https://www.dlri.co.jp/files/macro/678479.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "内外経済ウォッチ『欧州～フランスで広がる怒りの正体～』(2026年12月号)",
+    "Link": "https://www.dlri.co.jp/files/dlri/678239.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
+    "Name": "米国：鉱工業生産は予想外の下振れも堅調基調(2026年10月)   ～天候要因の剥落とAI需要の明暗～",
+    "Link": "https://www.dlri.co.jp/files/macro/678502.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.30",
+    "Name": "台湾統一地方選､民進党が地方基盤を立て直すも野党勢力はなお健在 ～次期総統選・総選挙に向けた候補者選びや野党協力が焦点に､対中関係の不透明感も続く～",
+    "Link": "https://www.dlri.co.jp/files/macro/684001.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.13",
+    "Name": "中東産油国の原油生産は回復進むも、供給不安の払拭にはほど遠い ～輸送経路の再構築が生産回復を後押しも、イラン情勢やフーシ派の動向が先行きを左右～",
+    "Link": "https://www.dlri.co.jp/files/macro/678215.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.26",
+    "Name": "2026年株式市場振り返りと2027年見通し 〜カタリストは「日銀利上げ」「食料品消費減税」「フィジカルAI開発進展」～",
+    "Link": "https://www.dlri.co.jp/files/macro/678573.pdf"
   },
   {
     "Source": "DLRI",
@@ -607,9 +583,45 @@
   },
   {
     "Source": "DLRI",
-    "Date": "2026.11.17",
-    "Name": "米中ロ首脳会談は国際秩序の転換点となるか ～協調期待の一方で「新たなヤルタ体制」への懸念も、ミドルパワーの外交戦略が問われる～",
-    "Link": "https://www.dlri.co.jp/files/macro/678301.pdf"
+    "Date": "2026.11.16",
+    "Name": "2026年7-9月期GDP（１次速報値） ～一時的な下押しで足踏みも、10-12月期は再び持ち直しへ～",
+    "Link": "https://www.dlri.co.jp/files/macro/678218.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.24",
+    "Name": "中小企業向け補助金政策・成長支援制度の課題 〜賃上げ要件の意義、成長宣言制度の効果、金利上昇下での財務・金融機関連携～",
+    "Link": "https://www.dlri.co.jp/files/macro/678497.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.18",
+    "Name": "時評『「運用は国家なり」』",
+    "Link": "https://www.dlri.co.jp/files/dlri/678221.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.12.01",
+    "Name": "OPECプラス､供給不安と供給過剰の狭間で難しい舵取りが続く ～2027年の生産枠の決定は持ち越し､物流の正常化と産油国間の協調が今後のカギを握る～",
+    "Link": "https://www.dlri.co.jp/files/macro/684073.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.12",
+    "Name": "価格転嫁の「第二波」に警戒（26年10月企業物価指数） ～川下への転嫁が続くなか、川上価格が再上昇。物価高長期化のリスク～",
+    "Link": "https://www.dlri.co.jp/files/macro/678201.pdf"
+  },
+  {
+    "Source": "DLRI",
+    "Date": "2026.11.19",
+    "Name": "米国の先端半導体規制は新たな段階へ、中国のAI開発に広がる包囲網 ～第三国経由の利用も制限、米中の技術分断が進むなかで問われる日本の対応～",
+    "Link": "https://www.dlri.co.jp/files/macro/678419.pdf"
+  },
+  {
+    "Source": "JRI",
+    "Date": "2026年11月30日",
+    "Name": "アジア・マンスリー2026年12月号 （PDF：1482KB）",
+    "Link": "https://www.jri.co.jp/file/report/asia/pdf/17144.pdf"
   },
   {
     "Source": "JRI",
@@ -646,6 +658,18 @@
     "Date": "2026年11月09日",
     "Name": "為替相場展望2026年11月号：◆ドル円：来春以降、緩やかな円高へ◆ユーロ：緩やかなユーロ安へ（PDF：1172KB）",
     "Link": "https://www.jri.co.jp/file/report/exchange/pdf/17097.pdf"
+  },
+  {
+    "Source": "MURC",
+    "Date": "2026/12/01",
+    "Name": "2026年7～9月期のGDP（2次速報）予測",
+    "Link": "https://www.murc.jp/wp-content/uploads/2026/12/gdp_est_2612_01.pdf"
+  },
+  {
+    "Source": "MURC",
+    "Date": "2026/11/30",
+    "Name": "スペインは8年ぶりの政権交代となる見通し",
+    "Link": "https://www.murc.jp/wp-content/uploads/2026/11/report_261130_01.pdf"
   },
   {
     "Source": "MURC",
@@ -739,6 +763,36 @@
   },
   {
     "Source": "NLI",
+    "Date": "2026年11月30日",
+    "Name": "曖昧さは悪なのか",
+    "Link": "https://www.nli-research.co.jp/files/topics/87445_ext_18_0.pdf?site=nli"
+  },
+  {
+    "Source": "NLI",
+    "Date": "2026年11月30日",
+    "Name": "中国：2026～28年の成長率見通し－党大会を控え、構造改革を優先しつつ景気を下支え、緩やかに減速",
+    "Link": "https://www.nli-research.co.jp/files/topics/87444_ext_18_0.pdf?site=nli"
+  },
+  {
+    "Source": "NLI",
+    "Date": "2026年11月30日",
+    "Name": "アジアパワー指数３位のインド～経済的影響力の拡大に向けた課題と展望～",
+    "Link": "https://www.nli-research.co.jp/files/topics/87443_ext_18_0.pdf?site=nli"
+  },
+  {
+    "Source": "NLI",
+    "Date": "2026年11月30日",
+    "Name": "鉱工業生産26年10月－事前予想を大きく下回る減産、先行きにも懸念材料",
+    "Link": "https://www.nli-research.co.jp/files/topics/87441_ext_18_0.pdf?site=nli"
+  },
+  {
+    "Source": "NLI",
+    "Date": "2026年11月30日",
+    "Name": "なぜ米国で麻疹が復活したのか－排除認定取り消しが映す米国社会の課題",
+    "Link": "https://www.nli-research.co.jp/files/topics/87442_ext_18_0.pdf?site=nli"
+  },
+  {
+    "Source": "NLI",
     "Date": "2026年11月27日",
     "Name": "フィジカルAIの覇権と日本企業の勝ち筋－米中の競争を読み解き、「仕事の知識」を世界で稼ぐ事業に変える－",
     "Link": "https://www.nli-research.co.jp/files/topics/87436_ext_18_0.pdf?site=nli"
@@ -769,33 +823,9 @@
   },
   {
     "Source": "NLI",
-    "Date": "2026年11月26日",
-    "Name": "米個人所得・消費支出（26年10月）－個人所得が前月、市場予想を上回った一方、個人消費は前月、市場予想を下回った",
-    "Link": "https://www.nli-research.co.jp/files/topics/87431_ext_18_0.pdf?site=nli"
-  },
-  {
-    "Source": "NLI",
-    "Date": "2026年11月25日",
-    "Name": "小規模な２次補正予算を編成へ－「補正予算依存からの脱却」に向け一歩前進",
-    "Link": "https://www.nli-research.co.jp/files/topics/87433_ext_18_0.pdf?site=nli"
-  },
-  {
-    "Source": "NLI",
     "Date": "2026年11月24日",
-    "Name": "Japan’s Economic Outlook for FY 2026–2028 (Nov. 2026)",
+    "Name": "Japan’s Economic Outlook for FY 2026–2028 (Nov. 20...",
     "Link": "https://www.nli-research.co.jp/files/topics/87424_ext_18_0.pdf?site=nli"
-  },
-  {
-    "Source": "NLI",
-    "Date": "2026年11月20日",
-    "Name": "消費者物価（全国26年10月）－コアCPI上昇率は12月に3％台へ",
-    "Link": "https://www.nli-research.co.jp/files/topics/87384_ext_18_0.pdf?site=nli"
-  },
-  {
-    "Source": "NLI",
-    "Date": "2026年11月19日",
-    "Name": "「右手と左手」の化学と「株式と債券」の経済学－ノーベル化学賞から考える「知の分散投資」と日本経済の未来",
-    "Link": "https://www.nli-research.co.jp/files/topics/87412_ext_18_0.pdf?site=nli"
   },
   {
     "Source": "NLI",
@@ -814,12 +844,6 @@
     "Date": "2026年10月30日",
     "Name": "2026年7-9月期の実質GDP～前期比▲0.1％（年率▲0.3％）を予測～",
     "Link": "https://www.nli-research.co.jp/files/topics/87228_ext_18_0.pdf?site=nli"
-  },
-  {
-    "Source": "NLI",
-    "Date": "2026年10月14日",
-    "Name": "ＩＭＦ世界経済見通し－世界経済はよく持ちこたえていると評価",
-    "Link": "https://www.nli-research.co.jp/files/topics/87014_ext_18_0.pdf?site=nli"
   },
   {
     "Source": "Sony FG",
